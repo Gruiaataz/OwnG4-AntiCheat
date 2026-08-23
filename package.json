@@ -1,0 +1,14 @@
+{
+  "name": "owng4-anticheat-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OwnG4 Anti Cheat storefront and account portal",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "pg": "^8.16.3",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1"
+  }
+}
